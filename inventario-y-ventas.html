@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Inventario POO</title>
+  </head>
+  <body>
+    <h2>Alta de Producto</h2>
+    <div>
+      <input id="nombre" placeholder="Nombre">
+      <input id="cantidad" type="number" placeholder="Cantidad">
+      <input id="precio" type="number" placeholder="Precio">
+      <input id="imagen" placeholder="URL Imagen">
+      <button onclick="agregarProducto()">Agregar</button>
+    </div>
+
+    <h2>Inventario</h2>
+    <div id="inventario">
+      <table border="1" cellspacing="0" cellpadding="6">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Imagen</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-inventario"></tbody>
+      </table>
+    </div>
+
+    <h2>Carrito</h2>
+    <div id="carrito">
+      <table border="1" cellspacing="0" cellpadding="6">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-carrito"></tbody>
+      </table>
+      <p>Total acumulado: $<span id="total">0.00</span></p>
+      <button onclick="vender()">Vender</button>
+    </div>
+
+    <section id="ticket" hidden>
+      <h2>Ticket de venta</h2>
+      <div id="ticket-contenido"></div>
+      <button onclick="imprimirTicket()">Imprimir ticket</button>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
